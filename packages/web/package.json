@@ -55,7 +55,7 @@
     "postcss": "latest",
     "postcss-preset-mantine": "latest",
     "postcss-simple-vars": "latest",
-    "vite": "^7.3.1",
+    "vite": "^8.0.10",
     "vite-plugin-pwa": "^1.2.0",
     "vite-tsconfig-paths": "latest",
     "vitest": "latest",
